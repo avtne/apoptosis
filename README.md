@@ -1,6 +1,6 @@
 ![Title](textures/title.png)
 
-A team submission for [Global Game Jam](https://globalgamejam.org) 2025 under the theme "Bubbles", made using [Godot](https://godotengine.org). You can play it in the browser, hosted in its [itch.io](https://avaxar.itch.io/apoptosis) page.
+A team submission for [Global Game Jam](https://globalgamejam.org) 2025 under the theme "Bubbles", made using [Godot](https://godotengine.org). You can play it in the browser, hosted in its [itch.io](https://avtne.itch.io/apoptosis) page.
 
 ## Description
 
